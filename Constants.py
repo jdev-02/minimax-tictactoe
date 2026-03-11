@@ -1,0 +1,33 @@
+# Window Parameters
+WIDTH = 600
+HEIGHT = 600
+
+# Board Configuration
+ROWS = 3
+COLS = 3
+
+# Offsets
+OFFSET = 50
+X_OFFSET = 80
+Y_OFFSET = 110
+
+SQSIZE = (WIDTH - (2*X_OFFSET))//ROWS
+LINE_WIDTH = 15
+
+# Colors
+BG_COLOR = (248, 189, 131)
+LINES_COLOR = (255, 224, 178)
+
+BLACK = (0,0,0)
+WHITE = (255,255,255)
+BLUE = (212, 231, 238)
+BEIGE = (248, 189, 131)
+
+# Circle
+CIRC_COLOR = (251, 245, 221)
+CIRC_WIDTH = 15
+RADIUS = SQSIZE // 4
+
+# Cross aka X
+X_COLOR = (66,66,66)
+X_WIDTH = 15
